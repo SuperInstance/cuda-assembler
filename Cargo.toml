@@ -1,7 +1,11 @@
 [package]
 name = "cuda-assembler"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-description = "Text-to-bytecode assembler for agent instruction sets with confidence encoding"
+license = "MIT"
+exclude = ["AGENT.md", "CLAUDE.md", "memory/", "target/"]
+repository = "https://github.com/SuperInstance/cuda-assembler"
+readme = "README.md"
+description = "Text-to-bytecode assembler for agent instruction sets with confidence opcodes"
 
 [dependencies]

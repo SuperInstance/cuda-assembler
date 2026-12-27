@@ -1,4 +1,5 @@
 /*!
+#![forbid(unsafe_code)]
 # cuda-assembler
 
 Two-pass text assembler for an agent instruction set, writing bytes.
